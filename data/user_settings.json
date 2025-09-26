@@ -1,0 +1,14 @@
+{
+    "company": {
+        "name": "AnaSRL",
+        "cui": "CUI"
+    },
+    "seller": {
+        "legal_id": "1234",
+        "vat": "5678",
+        "street": "brasov",
+        "city": "bucuresti",
+        "county": "bucuresti",
+        "country": "romania"
+    }
+}
